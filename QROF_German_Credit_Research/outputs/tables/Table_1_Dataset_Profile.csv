@@ -1,0 +1,6 @@
+Indicator,Value
+Total applicants,1000
+Good-credit applicants,700
+Bad-credit applicants,300
+Number of decision criteria,10
+Number of cross-validation folds,5

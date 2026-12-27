@@ -1,0 +1,11 @@
+Criterion,Mean CRITIC Weight,Direction
+credit_history_score,0.15838082890866226,benefit
+checking_score,0.13392380511422403,benefit
+installment_commitment,0.12629282306131265,cost
+num_dependents,0.12012258648630855,cost
+residence_since,0.11736304710952106,benefit
+employment_score,0.09902925799520404,benefit
+savings_score,0.07618754345021433,benefit
+existing_credits,0.0651112574228404,benefit
+duration,0.054763569345244276,cost
+credit_amount,0.0488252811064684,cost

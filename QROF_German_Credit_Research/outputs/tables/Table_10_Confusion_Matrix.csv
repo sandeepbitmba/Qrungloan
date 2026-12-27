@@ -1,0 +1,5 @@
+Method,True Negative,False Positive,False Negative,True Positive
+Q-ROF CRITIC-TOPSIS,464,236,144,156
+Conventional CRITIC-TOPSIS,458,242,166,134
+Logistic Regression,461,239,79,221
+Random Forest,481,219,93,207

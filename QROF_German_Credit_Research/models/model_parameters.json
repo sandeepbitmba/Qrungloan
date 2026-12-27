@@ -1,0 +1,30 @@
+{
+    "q": 3,
+    "hesitation": 0.2,
+    "criteria": [
+        "checking_score",
+        "credit_history_score",
+        "savings_score",
+        "employment_score",
+        "duration",
+        "credit_amount",
+        "installment_commitment",
+        "residence_since",
+        "existing_credits",
+        "num_dependents"
+    ],
+    "criterion_directions": {
+        "checking_score": "benefit",
+        "credit_history_score": "benefit",
+        "savings_score": "benefit",
+        "employment_score": "benefit",
+        "duration": "cost",
+        "credit_amount": "cost",
+        "installment_commitment": "cost",
+        "residence_since": "benefit",
+        "existing_credits": "benefit",
+        "num_dependents": "cost"
+    },
+    "random_state": 42,
+    "cross_validation_folds": 5
+}

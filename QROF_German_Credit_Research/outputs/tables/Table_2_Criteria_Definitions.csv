@@ -1,0 +1,11 @@
+Criterion,Direction,Operationalisation
+checking_score,benefit,Checking-account category mapped to an ordinal score
+credit_history_score,benefit,Credit-history category mapped to an ordinal score
+savings_score,benefit,Savings category mapped to an ordinal score
+employment_score,benefit,Employment-duration category mapped to an ordinal score
+duration,cost,Credit duration in months
+credit_amount,cost,Credit amount
+installment_commitment,cost,Installment rate as a percentage of disposable income
+residence_since,benefit,Years at current residence
+existing_credits,benefit,Number of existing credits
+num_dependents,cost,Number of dependents
